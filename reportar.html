@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reportar Incidente</title>
+</head>
+<body>
+
+    <header>
+        <h1>Sistema Help Desk</h1>
+        <p>Gestión de Incidentes Tecnológicos</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="reportar.html">Reportar Incidente</a></li>
+            <li><a href="tickets.html">Tickets</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section>
+            <h2>Registro de Incidentes</h2>
+
+            <form action="#" method="post">
+
+                <label for="titulo">Título del incidente:</label>
+                <br>
+                <input type="text" id="titulo" name="titulo" required>
+
+                <br><br>
+
+                <label for="categoria">Categoría:</label>
+                <br>
+                <select id="categoria" name="categoria">
+                    <option value="red">Red</option>
+                    <option value="hardware">Hardware</option>
+                    <option value="software">Software</option>
+                </select>
+
+                <br><br>
+
+                <p>Prioridad:</p>
+
+                <input type="radio" id="alta" name="prioridad" value="alta">
+                <label for="alta">Alta</label>
+
+                <br>
+
+                <input type="radio" id="media" name="prioridad" value="media">
+                <label for="media">Media</label>
+
+                <br>
+
+                <input type="radio" id="baja" name="prioridad" value="baja">
+                <label for="baja">Baja</label>
+
+                <br><br>
+
+                <label for="descripcion">Descripción detallada:</label>
+                <br>
+                <textarea id="descripcion" name="descripcion" rows="6" cols="50"></textarea>
+
+                <br><br>
+
+                <input type="submit" value="Enviar Incidente">
+                <input type="reset" value="Limpiar Formulario">
+
+            </form>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
