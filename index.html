@@ -3,55 +3,65 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Help Desk - Inicio</title>
+    <title>UI Kit - Sistema de Gestión de Incidentes</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <h1>Sistema Help Desk</h1>
-        <p>Gestión de Incidentes Tecnológicos</p>
-    </header>
+    <h1>Biblioteca de Componentes UI</h1>
+    <p>Sistema de Gestión de Incidentes</p>
 
-    <nav>
-        <ul>
-            <li><a href="index.html">Inicio</a></li>
-            <li><a href="reportar.html">Reportar Incidente</a></li>
-            <li><a href="tickets.html">Tickets</a></li>
-        </ul>
-    </nav>
+    <hr>
 
-  <main>
+    <h2>Botones</h2>
 
-    <section>
-        <h2>Bienvenido al Sistema</h2>
-        <p>
-            Este sistema permite registrar, administrar y consultar
-            incidentes reportados por los usuarios.
-        </p>
-    </section>
+    <button class="btn btn-primario">Botón Primario</button>
 
-    <section>
-        <h2>Resumen General</h2>
+    <button class="btn btn-secundario">Botón Secundario</button>
 
-        <article>
-            <h3>Tickets Abiertos</h3>
-            <p>15</p>
-        </article>
+    <button class="btn btn-peligro">Botón Peligro</button>
 
-        <article>
-            <h3>Tickets En Proceso</h3>
-            <p>8</p>
-        </article>
+<hr>
 
-        <article>
-            <h3>Tickets Cerrados</h3>
-            <p>30</p>
-        </article>
+<h2>Formulario</h2>
 
-    </section>
+<label for="titulo">Título del incidente</label><br>
+<input
+    type="text"
+    id="titulo"
+    class="form-control"
+    placeholder="Ingrese el título del incidente">
 
-</main>
+<label for="prioridad">Prioridad</label><br>
+<select id="prioridad" class="form-control">
+    <option>Seleccione una prioridad</option>
+    <option>Alta</option>
+    <option>Media</option>
+    <option>Baja</option>
+</select>
 
+<hr>
+
+<h2>Card de Ticket</h2>
+
+<div class="card">
+    <h3>Incidente #001</h3>
+    <p><strong>Usuario:</strong> Juan Pérez</p>
+    <p><strong>Descripción:</strong> La computadora no enciende.</p>
+    <p><strong>Estado:</strong> Pendiente</p>
+</div>
+
+<hr>
+
+<h2>Badges de Prioridad</h2>
+
+<span class="badge badge-alta">Alta</span>
+
+<span class="badge badge-media">Media</span>
+
+<span class="badge badge-baja">Baja</span>
 
 </body>
+
 </html>

@@ -1,0 +1,116 @@
+:root {
+    --color-primario: #2563eb;
+    --color-secundario: #6b7280;
+    --color-exito: #22c55e;
+    --color-error: #ef4444;
+    --color-advertencia: #f59e0b;
+
+    --color-fondo: #f5f7fa;
+    --color-texto: #1f2937;
+    --color-blanco: #ffffff;
+    --color-borde: #d1d5db;
+
+    --fuente-principal: Arial, Helvetica, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--fuente-principal);
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    padding: 20px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    color: var(--color-blanco);
+    transition: 0.3s;
+    margin: 5px;
+}
+
+.btn-primario {
+    background-color: var(--color-primario);
+}
+
+.btn-secundario {
+    background-color: var(--color-secundario);
+}
+
+.btn-peligro {
+    background-color: var(--color-error);
+}
+
+.btn:hover {
+    opacity: 0.85;
+}
+
+.btn:focus {
+    outline: 3px solid var(--color-advertencia);
+    outline-offset: 2px;
+}
+
+.form-control {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--color-borde);
+    border-radius: 6px;
+    font-size: 16px;
+    margin-bottom: 15px;
+    font-family: var(--fuente-principal);
+    transition: 0.3s;
+}
+
+.form-control:focus {
+    border-color: var(--color-primario);
+    box-shadow: 0 0 5px rgba(37, 99, 235, 0.4);
+    outline: none;
+}
+
+.card {
+    background-color: var(--color-blanco);
+    border: 1px solid var(--color-borde);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+.card p {
+    margin-bottom: 8px;
+}
+
+.badge {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    color: var(--color-blanco);
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.badge-alta {
+    background-color: var(--color-error);
+}
+
+.badge-media {
+    background-color: var(--color-advertencia);
+}
+
+.badge-baja {
+    background-color: var(--color-exito);
+}
